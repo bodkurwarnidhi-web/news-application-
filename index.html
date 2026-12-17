@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="icon-img">
+        <img src="new-png-removebg-preview.png" />
+      </div>
+
+      <div class="navgation">
+        <ul class="list-container">
+          <li onclick="addNews('cricket')">Cricket</li>
+          <li onclick="addNews('Politics')">Politics</li>
+          <li onclick="addNews('ai')">AI</li>
+        </ul>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="text" name="text" />
+        <button id="btn">Search</button>
+      </div>
+    </nav>
+
+    <main id="main">
+      
+    </main>
+
+    <template id="template">
+        <div class="card" id="card">
+        <div class="news-img" id="news-img"></div>
+        <div class="title" id="title">title</div>
+        <div class="para" id="para">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempora qui
+          vero perferendis iste provident? Similique dolor iure itaque nihil
+          est, commodi, cumque minus voluptatibus quos excepturi hic quia.
+          Nulla, quis!
+        </div>
+      </div>
+    </template>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
